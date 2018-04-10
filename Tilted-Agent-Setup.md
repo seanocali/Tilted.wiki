@@ -13,11 +13,11 @@ Tilted Agent runs quietly in the system tray.  Double click to open it, or you c
 
 Tilted Agent runs as a simple, self-contained web server.  If you need to change the default port number, simply enter the new number in the text box. The button to the right will reset this to the default value.
 ### **Configure Steam**
-![](https://lh4.googleusercontent.com/0SM2CTW0HTEURGhpNpVCRZK8aH3jUv8ztdMhITRWSAyaB28gV9AeKqHAHCT4yto7oyYezA8EQ3Bz2_uNHe2h=w1719-h1006)
+![](https://lh4.googleusercontent.com/OnxfkzfwBu6GOvhGX_VG8HZ2K8Rd-ACTDppozW7HeSCTpSQTIKZHiXIrZJsNaaoGgLD4ZuRGX1X5hTLpJmRq=w1719-h1006)
 
 If the Steam Client is installed on your PC, Tilted Agent will automatically detect it. No configuration is necessary, just select which Steam game categories you want to include in your Tilted Library, or click the toggle switch to include them all.
 
-![](https://lh4.googleusercontent.com/OnxfkzfwBu6GOvhGX_VG8HZ2K8Rd-ACTDppozW7HeSCTpSQTIKZHiXIrZJsNaaoGgLD4ZuRGX1X5hTLpJmRq=w1719-h1006)
+![](https://lh4.googleusercontent.com/0SM2CTW0HTEURGhpNpVCRZK8aH3jUv8ztdMhITRWSAyaB28gV9AeKqHAHCT4yto7oyYezA8EQ3Bz2_uNHe2h=w1719-h1006)
 
 ### **Configure RetroArch**
 [RetroArch](http://www.retroarch.com/) combines scores of different emulators into one program. For many people it is the only emulator program they will need. 
