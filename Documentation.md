@@ -1,1 +1,1 @@
-Welcome to the TiltedAgent wiki!
+Getting up and running with Tilted is fast and easy.
