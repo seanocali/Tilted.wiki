@@ -9,8 +9,9 @@ The first step is to [download](https://github.com/seanocali/TiltedAgent/release
 
 Tilted Agent runs quietly in the system tray.  Double click to open it, or you can right click and choose "Settings."
 ### **Configure Server**
+![](https://lh6.googleusercontent.com/WzuU_eNxYSXOgeEggXkO1AsEM27gYgmhUp3xbIhoQRY2v7aG6RoptpejlMWx8Eapl6cH2HqdUsSErU_H6dbF=w2593-h1518)
 
-
+Tilted Agent runs as a simple, small, and self-contained web server.  If you need to change the default port number, simply enter the new number in the text box. The button to the right will reset this to the default value.
 ### **Configure Steam**
 
 
