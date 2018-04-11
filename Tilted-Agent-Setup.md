@@ -13,7 +13,7 @@ Tilted Agent runs quietly in the system tray.  Double click to open it, or you c
 
 Tilted Agent runs as a simple, self-contained web server.  If you need to change the default port number, simply enter the new number in the text box. The button to the right will reset this to the default value.
 ### **Configure Steam**
-![](https://lh4.googleusercontent.com/OnxfkzfwBu6GOvhGX_VG8HZ2K8Rd-ACTDppozW7HeSCTpSQTIKZHiXIrZJsNaaoGgLD4ZuRGX1X5hTLpJmRq=w1719-h1006)
+![](https://lh5.googleusercontent.com/uayYSzXRrhYMu-plDQHrP045tpz1b6BzyBK2vtKZPjbzd7GP_WgXA1NX3VSuutmf1MsTZnRSKqQCN_8w0vkd=w2112-h1494)
 
 If the Steam Client is installed on your PC, Tilted Agent will automatically detect it. No configuration is necessary, just select which Steam game categories you want to include in your Tilted Library, or click the toggle switch to include them all.
 
