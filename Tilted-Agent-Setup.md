@@ -31,4 +31,4 @@ If the Steam Client is installed on your PC, Tilted Agent will automatically det
 
 Follow the same steps above as RetroArch but instead choose your rocketlauncher.exe file. Only add RocketLauncher if you intend to use it, as it will become the default launcher for all your platforms.
 
-![](https://lh4.googleusercontent.com/sLiNLtAGYUGC6tYPGCorw9f4I00AxlFnL7HJKZJKsmOzJIy-Gn3RajTEG25_ftRVAsJpTAOBLC61d6Q0NAC7=w3177-h1926)
+![](https://lh3.googleusercontent.com/xgD1qse1iOw2CNZcdpR4yGkk5-filk3-7l8FCoxnz0EaMaE8Q__eKsAhIurBElUzvVxOAl3KBFnjuhV-r5Ay=w3175-h1924)
