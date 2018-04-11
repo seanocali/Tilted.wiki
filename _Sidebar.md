@@ -7,7 +7,7 @@
 * [Advanced Features](https://github.com/seanocali/TiltedAgent/wiki)
 	 - [Basic Skin Creation](https://github.com/seanocali/TiltedAgent/wiki/)
 	 - [Advanced Skin Creation](https://github.com/seanocali/TiltedAgent/wiki/)
-         - [Basic Skin Creation](https://github.com/seanocali/TiltedAgent/wiki/)
+    - [Basic Skin Creation](https://github.com/seanocali/TiltedAgent/wiki/)
 	 - [Advanced Skin Creation](https://github.com/seanocali/TiltedAgent/wiki/)
 * [Tiled Media Tool](https://github.com/seanocali/TiltedAgent/wiki)
 	 - [Batch Media Scraping](https://github.com/seanocali/TiltedAgent/wiki/)
