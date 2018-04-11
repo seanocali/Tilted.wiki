@@ -17,7 +17,7 @@ Tilted Agent runs as a simple, self-contained web server.  If you need to change
 
 If the Steam Client is installed on your PC, Tilted Agent will automatically detect it. No configuration is necessary, just select which Steam game categories you want to include in your Tilted Library, or click the toggle switch to include them all.
 
-![](https://lh4.googleusercontent.com/0SM2CTW0HTEURGhpNpVCRZK8aH3jUv8ztdMhITRWSAyaB28gV9AeKqHAHCT4yto7oyYezA8EQ3Bz2_uNHe2h=w1719-h1006)
+![](https://lh5.googleusercontent.com/5jtgL3OPAGbme4KwpkYLZ-YNKjUeXFKswlr4meJEDmyFTdzGEbqjLCBOuM93rS3juuRnHx10Manvi7_sjQS_=w2112-h1494)
 
 ### **Configure RetroArch**
 [RetroArch](http://www.retroarch.com/) combines scores of different emulators into one program. For many people, RetroArch is the only emulator program they will need. Under "Emulators & Launchers" click the "Add" button.
