@@ -20,4 +20,4 @@ If the Steam Client is installed on your PC, Tilted Agent will automatically det
 ![](https://lh4.googleusercontent.com/0SM2CTW0HTEURGhpNpVCRZK8aH3jUv8ztdMhITRWSAyaB28gV9AeKqHAHCT4yto7oyYezA8EQ3Bz2_uNHe2h=w1719-h1006)
 
 ### **Configure RetroArch**
-[RetroArch](http://www.retroarch.com/) combines scores of different emulators into one program. For many people it is the only emulator program they will need. 
+[RetroArch](http://www.retroarch.com/) combines scores of different emulators into one program. For many people, RetroArch is the only emulator program they will need. Under "Emulators & Launchers" click the "Add" button.
