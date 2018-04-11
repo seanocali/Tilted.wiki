@@ -25,3 +25,10 @@ If the Steam Client is installed on your PC, Tilted Agent will automatically det
 [RetroArch](http://www.retroarch.com/) combines scores of different emulators into one program. For many people, RetroArch is the only emulator program they will need. Under "Emulators & Launchers" click the "Add" button to reveal the popup form to add a new emulator. Click the button to set the folder location. Navigate to your RetroArch folder and select retroarch.exe. Click "Save" and you're done.
 
 ![](https://lh6.googleusercontent.com/LVscNb6TLHn4Wr-N9y-Rv7lIh5_P0MgbHsWZJ360trCKQTNBqYdLxSOEHUlkhZELOZQxJs-1OlOQ7hHYUlZO=w3177-h1926)
+
+### **Configure RocketLauncher (optional)**
+![](https://lh5.googleusercontent.com/z9kFqemhg64xcsQxe8bTH39CIvmfuH9gXw7qAW6UfxziPZJrXFlGQtwYcw_xT3s5jW6A46KydVlcVHBp2I1r=w3177-h1926)
+
+Follow the same steps above as RetroArch but instead choose your rocketlauncher.exe file. Only add RocketLauncher if you intend to use it, as it will become the default launcher for all your platforms.
+
+![](https://lh4.googleusercontent.com/sLiNLtAGYUGC6tYPGCorw9f4I00AxlFnL7HJKZJKsmOzJIy-Gn3RajTEG25_ftRVAsJpTAOBLC61d6Q0NAC7=w3177-h1926)
