@@ -1,4 +1,4 @@
-* [Introduction](https://github.com/Microsoft/XamlBehaviors/wiki)
+* [Documentation](https://github.com/seanocali/TiltedAgent/wiki)
 * Getting Started
 	 - [Setting Up Tilted Agent](https://github.com/Microsoft/XamlBehaviors/wiki/Symbols-for-Debugging)
 	 - [Setting Up Tilted UI](https://github.com/Microsoft/XamlBehaviors/wiki/Versioning)
