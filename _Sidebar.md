@@ -1,3 +1,4 @@
+* [Getting Started](https://github.com/seanocali/TiltedAgent/wiki/Downloads)
 * [Getting Started](https://github.com/seanocali/TiltedAgent/wiki)
 	 - [Setting Up Tilted Agent](https://github.com/seanocali/TiltedAgent/wiki/Setting-Up-Tilted-Agent)
 	 - [Setting Up Tilted UI](https://github.com/seanocali/TiltedAgent/wiki/)
