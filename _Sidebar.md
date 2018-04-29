@@ -3,7 +3,7 @@
 	 - [Setting Up Tilted Agent](https://github.com/seanocali/TiltedAgent/wiki/Setting-Up-Tilted-Agent)
 	 - [Setting Up Tilted UI](https://github.com/seanocali/TiltedAgent/wiki/)
 * [Common Features](https://github.com/seanocali/TiltedAgent/wiki)
-	 - [Playlist Generator](https://github.com/seanocali/TiltedAgent/wiki/)
+	 - [Playlist Generator](https://github.com/seanocali/Tilted/wiki/Playlist-Generator)
 	 - [Library Preferences](https://github.com/seanocali/TiltedAgent/wiki/)
 	 - [Search](https://github.com/seanocali/TiltedAgent/wiki/)
 	 - [Smartlists](https://github.com/seanocali/TiltedAgent/wiki/)
