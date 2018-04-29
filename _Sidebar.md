@@ -8,7 +8,7 @@
 	 - [Search](https://github.com/seanocali/TiltedAgent/wiki/)
 	 - [Smartlists](https://github.com/seanocali/TiltedAgent/wiki/)
 * [Advanced Features](https://github.com/seanocali/TiltedAgent/wiki)
-	 - [API](https://github.com/seanocali/TiltedAgent/wiki/)
+	 - [API](https://github.com/seanocali/Tilted/wiki/API)
 	 - [Custom Database](https://github.com/seanocali/TiltedAgent/wiki/)
 	 - [Custom Playlists](https://github.com/seanocali/TiltedAgent/wiki/)
 	 - [Basic Skin Creation](https://github.com/seanocali/TiltedAgent/wiki/)
