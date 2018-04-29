@@ -1,4 +1,4 @@
-While a user’s library represents all of the games available on the system, playlists provide a filtered and better organized presentation of that library.  Whenever a user browses or searches for games in Titled, they are using playlists.
+While a user’s library represents all of the games available on the system, playlists provide a filtered and better organized presentation of that library.  Whenever a user browses or searches for games in Titled UI, they are using playlists.
 
 Playlists offer two distinct advantages:
 
