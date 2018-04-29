@@ -1,7 +1,7 @@
 * [Downloads](https://github.com/seanocali/TiltedAgent/wiki/Downloads)
 * [Getting Started](https://github.com/seanocali/TiltedAgent/wiki)
 	 - [Setting Up Tilted Agent](https://github.com/seanocali/TiltedAgent/wiki/Setting-Up-Tilted-Agent)
-	 - [Setting Up Tilted UI](https://github.com/seanocali/TiltedAgent/wiki/)
+	 - [Setting Up Tilted UI](https://github.com/seanocali/Tilted/wiki/Setting-Up-Tilted-UI)
 * [Common Features](https://github.com/seanocali/TiltedAgent/wiki)
 	 - [Playlist Generator](https://github.com/seanocali/Tilted/wiki/Playlist-Generator)
 	 - [Library Settings](https://github.com/seanocali/Tilted/wiki/Library-Settings)
