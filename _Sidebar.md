@@ -6,7 +6,7 @@
 	 - [Playlist Generator](https://github.com/seanocali/Tilted/wiki/Playlist-Generator)
 	 - [Library Settings](https://github.com/seanocali/Tilted/wiki/Library-Settings)
 	 - [Search](https://github.com/seanocali/Tilted/wiki/Search)
-	 - [Smartlists](https://github.com/seanocali/TiltedAgent/wiki/)
+	 - [Smartlists](https://github.com/seanocali/Tilted/wiki/Smartlists)
 * [Advanced Features](https://github.com/seanocali/TiltedAgent/wiki)
 	 - [API](https://github.com/seanocali/Tilted/wiki/API)
 	 - [Custom Database](https://github.com/seanocali/TiltedAgent/wiki/)
