@@ -9,7 +9,7 @@
 	 - [Smartlists](https://github.com/seanocali/Tilted/wiki/Smartlists)
 * [Advanced Features](https://github.com/seanocali/TiltedAgent/wiki)
 	 - [API](https://github.com/seanocali/Tilted/wiki/API)
-	 - [Custom Database](https://github.com/seanocali/TiltedAgent/wiki/)
+	 - [Custom Database](https://github.com/seanocali/Tilted/wiki/Custom-Database)
 	 - [Custom Playlists](https://github.com/seanocali/TiltedAgent/wiki/)
 	 - [Basic Skin Creation](https://github.com/seanocali/Tilted/wiki/Basic-Skin-Guide)
 	 - [Advanced Skin Creation](https://github.com/seanocali/TiltedAgent/wiki/)
