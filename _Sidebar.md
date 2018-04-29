@@ -5,7 +5,7 @@
 * [Common Features](https://github.com/seanocali/TiltedAgent/wiki)
 	 - [Playlist Generator](https://github.com/seanocali/Tilted/wiki/Playlist-Generator)
 	 - [Library Settings](https://github.com/seanocali/Tilted/wiki/Library-Settings)
-	 - [Search](https://github.com/seanocali/TiltedAgent/wiki/)
+	 - [Search](https://github.com/seanocali/Tilted/wiki/Search)
 	 - [Smartlists](https://github.com/seanocali/TiltedAgent/wiki/)
 * [Advanced Features](https://github.com/seanocali/TiltedAgent/wiki)
 	 - [API](https://github.com/seanocali/Tilted/wiki/API)
