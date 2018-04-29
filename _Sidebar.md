@@ -11,7 +11,7 @@
 	 - [API](https://github.com/seanocali/Tilted/wiki/API)
 	 - [Custom Database](https://github.com/seanocali/Tilted/wiki/Custom-Database)
 	 - [Custom Playlists](https://github.com/seanocali/TiltedAgent/wiki/)
-	 - [Basic Skin Creation](https://github.com/seanocali/Tilted/wiki/Basic-Skin-Guide)
+	 - [Basic Skin Creation](https://github.com/seanocali/Tilted/wiki/Basic-Skin-Creation)
 	 - [Advanced Skin Creation](https://github.com/seanocali/TiltedAgent/wiki/)
 * [Tiled Media Tool](https://github.com/seanocali/TiltedAgent/wiki)
 	 - [Batch Media Scraping](https://github.com/seanocali/TiltedAgent/wiki/)
